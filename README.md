@@ -54,7 +54,7 @@
 |---|---|
 | 🚗 [Ride Management System](https://github.com/sejalpachaghare/Ride_Management_System-) | Frappe custom app with vehicle tracking, driver management & booking integration |
 | ✈️ [Airline Management System](https://github.com/sejalpachaghare/airline_management_system) | Frappe custom app for flight tracking, passenger booking & workflow automation |
-| 🔨 [Kitchen Renovation Platform](https://github.com/sejalpachaghare/Kitchen-Renovation-Platform) | Frappe custom app for the end-to-end kitchen renovation lifecycle (order → installation → closure) — workflow-driven ERPNext automation of Sales Orders, Delivery Notes & Sales Invoices, role-based permissions, REST APIs, background CRM sync, custom reports & DB performance tuning |
+| 🔨 [Kitchen Renovation Platform](https://github.com/sejalpachaghare/Kitchen-Renovation-Platform) | Frappe custom app for the kitchen renovation lifecycle — ERPNext order → delivery → invoice automation, role-based workflows, REST APIs, background CRM sync & DB tuning |
 
 ---
 <p align="center">⭐ Open to collaborating on Frappe / ERPNext projects and AI + ERP ideas!</p>
